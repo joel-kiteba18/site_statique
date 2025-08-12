@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="./eduford_img/logo.png" alt=""></a>
+            <div class="nav_links" id="NavLinks">
+                <img src="./eduford_img/icons8_close_32px.png" class="icon_close" onclick="HideMenu()">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="course.html">COURS</a></li>
+                    <li><a href="Blog.html">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <img src="./eduford_img/menu.png" class="menu" onclick="ShowMenu()">
+        </nav>
+        <div class="text-box">
+            <h1>Contact us</h1>
+
+        </div>
+
+
+    </section>
+    <section class="contact-us">
+        <div class="row">
+            <div class="contact-col">
+                <img src="./eduford_img/icons8_home_26px.png" class="icn_contact">
+                <span>
+                    <h5>Bunia, roand,  Building</h5>
+                    <p>Goma town, office quoter</p>
+                </span>
+            </div>
+            <div class="contact-col">
+                <img src="./eduford_img/icons8_phone_26px.png" class="icn_contact">
+                <span>
+                    <h5>+ 243 83 86 96 468</h5>
+                    <p>monday to saturday, 10am up to 6pm</p>
+                </span>
+            </div>
+            <div class="contact-col">
+                <img src="./eduford_img/icons8_edit_message_24px.png" class="icn_contact">
+                <span>
+                    <h5>joelkiteba@gmail.com</h5>
+                    <p>our email service</p>
+                </span>
+            </div>
+            <div class="contact-col">
+                <form action="">
+                    <input type="text" placeholder="Enter your name" required>
+                    <input type="email" placeholder="Enter Emai adress" required>
+                    <input type="text" placeholder="Enter your subject" required>
+                    <textarea rows="8" placeholder="Message" required></textarea>
+                    <button type="submit" class="hero-btn red-btn">Send message</button>
+                </form>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="footer">
+        <h4>ABOUT US</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus saepe labore veritatis mole stias iusto tenetur perferendis atque quos dignissimos repudiandae quas dolore ipsa, ea laboriosam suscipit maiores, quo aperiam deleniti!</p>
+        <div class="icons">
+            <img src="./eduford_img/icons8_facebook_48px.png">
+            <img src="./eduford_img/icons8_instagram_48px.png">
+            <img src="./eduford_img/icons8_youtube_48px.png">
+            <img src="./eduford_img/icons8_twitter_48px.png">
+            <img src="./eduford_img/icons8_linkedin_48px.png">
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- ------------------code de javascript pour la responsivite de navbar --------------------------------->
+    <script>
+        var NavLinks = document.getElementById("NavLinks");
+
+        function ShowMenu() {
+            NavLinks.style.right = "0";
+        }
+
+        function HideMenu() {
+            NavLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>

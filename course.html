@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>course</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="./eduford_img/logo.png" alt=""></a>
+            <div class="nav_links" id="NavLinks">
+                <img src="./eduford_img/icons8_close_32px.png" class="icon_close" onclick="HideMenu()">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="">COURS</a></li>
+                    <li><a href="Blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <img src="./eduford_img/menu.png" class="menu" onclick="ShowMenu()">
+        </nav>
+        <div class="text-box">
+            <h1>our course</h1>
+
+        </div>
+
+
+    </section>
+    <!-- --------------------cours------------------------ -->
+    <section class="course">
+        <h1>courses we offer</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elitnisi cuIllo, libero.</p>
+
+
+        <div class="row">
+            <div class="course-col">
+                <h3>intermediaire</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sint porro error quos atque quas soluta illo iusto dolorum, pariatur sunt, blanditiis possimus eligendi facilis cum ullam tempore tempora nobis alias.</p>
+            </div>
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sint porro error quos atque quas soluta illo iusto dolorum, pariatur sunt, blanditiis possimus eligendi facilis cum ullam tempore tempora nobis alias.</p>
+            </div>
+            <div class="course-col">
+                <h3>post graduation</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sint porro error quos atque quas soluta illo iusto dolorum, pariatur sunt, blanditiis possimus eligendi facilis cum ullam tempore tempora nobis alias.</p>
+            </div>
+
+
+        </div>
+
+    </section>
+    <!-- --------------------------facilities-------------------------- -->
+    <section class="facilities">
+        <h1>our facilities</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elitnisi cuIllo, libero.</p>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="./eduford_img/library.png">
+                <h3>world class Librery</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto dolore accusantium cumque! Alias soluta, maio res quidem id impedit, quas fuga porro pariatur consequuntur dolor suscipit repellat dolore voluptatum officia quos.
+
+                </p>
+            </div>
+            <div class="facilities-col">
+                <img src="./eduford_img/basketball.png">
+                <h3>Largrdt Play Ground</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto dolore accusantium cumque! Alias soluta, maio res quidem id impedit, quas fuga porro pariatur consequuntur dolor suscipit repellat dolore voluptatum officia quos.
+
+                </p>
+            </div>
+            <div class="facilities-col">
+                <img src="./eduford_img/cafeteria.png">
+                <h3>Tasty and Healty Food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto dolore accusantium cumque! Alias soluta, maio res quidem id impedit, quas fuga porro pariatur consequuntur dolor suscipit repellat dolore voluptatum officia quos.
+
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="footer">
+        <h4>ABOUT US</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus saepe labore veritatis mole stias iusto tenetur perferendis atque quos dignissimos repudiandae quas dolore ipsa, ea laboriosam suscipit maiores, quo aperiam deleniti!</p>
+        <div class="icons">
+            <img src="./eduford_img/icons8_facebook_48px.png">
+            <img src="./eduford_img/icons8_instagram_48px.png">
+            <img src="./eduford_img/icons8_youtube_48px.png">
+            <img src="./eduford_img/icons8_twitter_48px.png">
+            <img src="./eduford_img/icons8_linkedin_48px.png">
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- ------------------code de javascript pour la responsivite de navbar --------------------------------->
+    <script>
+        var NavLinks = document.getElementById("NavLinks");
+
+        function ShowMenu() {
+            NavLinks.style.right = "0";
+        }
+
+        function HideMenu() {
+            NavLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>

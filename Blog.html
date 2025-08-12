@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="./eduford_img/logo.png" alt=""></a>
+            <div class="nav_links" id="NavLinks">
+                <img src="./eduford_img/icons8_close_32px.png" class="icon_close" onclick="HideMenu()">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="course.html">COURS</a></li>
+                    <li><a href="">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <img src="./eduford_img/menu.png" class="menu" onclick="ShowMenu()">
+        </nav>
+        <div class="text-box">
+            <h1>our certificate& online programs for 2025</h1>
+
+        </div>
+
+
+    </section>
+    <!-- --------------------blog page content----------------------- -->
+    <section class="Blog-content">
+        <div class="row">
+            <div class="Blog-left">
+                <img src="./eduford_img/certificate.jpg">
+                <h2>our certificate& online programs for 2025</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius culpa repudiandae ipsam deserunt maiores repellat consectetur ab debitis possimus aperiam facere fuga provident voluptates incidunt, tempore qui est dolore reprehenderit? Lorem
+                    ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur tenetur architecto, eos eum m odi excepturi sunt voluptates quibusdam provident nisi, ducimus d oloremque eaque! Facilis exercitationem, impedit eaque ea ipsum cumque.</p>
+                <br>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius culpa repudiandae ipsam deserunt maiores repellat consectetur ab debitis possimus aperiam facere fuga provident voluptates incidunt, tempore qui est dolore reprehenderit? Lorem ipsum dolor,
+                    sit amet consectetur adipisicing elit. Consequuntur tenetur architecto, eos eum m odi excepturi sunt voluptates quibusdam provident nisi, ducimus d oloremque eaque! Facilis exercitationem, impedit eaque ea ipsum cumque.
+                </p>
+                <br>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius culpa repudiandae ipsam deserunt maiores repellat consectetur ab debitis possimus aperiam facere fuga provident voluptates incidunt, tempore qui est dolore reprehenderit? Lorem ipsum dolor,
+                    sit amet consectetur adipisicing elit. Consequuntur tenetur architecto, eos eum m odi excepturi sunt voluptates quibusdam provident nisi, ducimus d oloremque eaque! Facilis exercitationem, impedit eaque ea ipsum cumque.
+                </p>
+                <br>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius culpa repudiandae ipsam deserunt maiores repellat consectetur ab debitis possimus aperiam facere fuga provident voluptates incidunt, tempore qui est dolore reprehenderit? Lorem ipsum dolor,
+                    sit amet consectetur adipisicing elit. Consequuntur tenetur architecto, eos eum m odi excepturi sunt voluptates quibusdam provident nisi, ducimus d oloremque eaque! Facilis exercitationem, impedit eaque ea ipsum cumque.
+                </p>
+                <div class="comment-box">
+                    <h3>Leave a comment</h3>
+                    <form class="comment-form">
+                        <input type="text" placeholder="Enter name" required>
+                        <input type="email" placeholder="Enter Email" required>
+                        <textarea rows="5" placeholder="your comment"></textarea>
+                        <button type="submit" class="hero-btn red-btn"> POST COMMENT</button>
+                    </form>
+
+                </div>
+            </div>
+            <div class="Blog-right">
+                <h3>poste categories</h3>
+                <div>
+                    <span>Busness Analytics</span>
+                    <span>21</span>
+
+                </div>
+                <div>
+                    <span>Data science</span>
+                    <span>28</span>
+
+                </div>
+                <div>
+                    <span>Machine learning</span>
+                    <span>15</span>
+
+                </div>
+                <div>
+                    <span>computer sciences</span>
+                    <span>34</span>
+
+                </div>
+                <div>
+                    <span>AutoCad</span>
+                    <span>42</span>
+
+                </div>
+                <div>
+                    <span>Journalisation</span>
+                    <span>22</span>
+
+                </div>
+                <div>
+                    <span>commerce</span>
+                    <span>30</span>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <section class="footer">
+        <h4>ABOUT US</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus saepe labore veritatis mole stias iusto tenetur perferendis atque quos dignissimos repudiandae quas dolore ipsa, ea laboriosam suscipit maiores, quo aperiam deleniti!</p>
+        <div class="icons">
+            <img src="./eduford_img/icons8_facebook_48px.png">
+            <img src="./eduford_img/icons8_instagram_48px.png">
+            <img src="./eduford_img/icons8_youtube_48px.png">
+            <img src="./eduford_img/icons8_twitter_48px.png">
+            <img src="./eduford_img/icons8_linkedin_48px.png">
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- ------------------code de javascript pour la responsivite de navbar --------------------------------->
+    <script>
+        var NavLinks = document.getElementById("NavLinks");
+
+        function ShowMenu() {
+            NavLinks.style.right = "0";
+        }
+
+        function HideMenu() {
+            NavLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>

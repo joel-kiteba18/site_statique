@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A bout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="./eduford_img/logo.png" alt=""></a>
+            <div class="nav_links" id="NavLinks">
+                <img src="./eduford_img/icons8_close_32px.png" class="icon_close" onclick="HideMenu()">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="course.html">COURS</a></li>
+                    <li><a href="">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <img src="./eduford_img/menu.png" class="menu" onclick="ShowMenu()">
+        </nav>
+        <div class="text-box">
+            <h1>About us</h1>
+
+        </div>
+
+
+    </section>
+
+
+    <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+                <h1>we are the world's Biggest university</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cum possimus quasi, labore suscipit amet illum minima voluptatibus, itaque quod vitae ipsum eveniet. Reprehenderit distinct io placeat aut beatae! Earum, temporibus tempora?</p>
+                <a href="" class="hero-btn red-btn"> EXPLORE NOW</a>
+
+            </div>
+            <div class="about-col">
+                <img src="./eduford_img/about.jpg" alt="">
+
+            </div>
+
+        </div>
+    </section>
+    <section class="footer">
+        <h4>ABOUT US</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus saepe labore veritatis mole stias iusto tenetur perferendis atque quos dignissimos repudiandae quas dolore ipsa, ea laboriosam suscipit maiores, quo aperiam deleniti!</p>
+        <div class="icons">
+            <img src="./eduford_img/icons8_facebook_48px.png">
+            <img src="./eduford_img/icons8_instagram_48px.png">
+            <img src="./eduford_img/icons8_youtube_48px.png">
+            <img src="./eduford_img/icons8_twitter_48px.png">
+            <img src="./eduford_img/icons8_linkedin_48px.png">
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- ------------------code de javascript pour la responsivite de navbar --------------------------------->
+    <script>
+        var NavLinks = document.getElementById("NavLinks");
+
+        function ShowMenu() {
+            NavLinks.style.right = "0";
+        }
+
+        function HideMenu() {
+            NavLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>
